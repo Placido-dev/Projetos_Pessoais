@@ -3,10 +3,17 @@
 import os
 os.system("cls")
 
-numero = int(input())
-hrs_trabalhadas = int(input())
-valor_hr = float(input())
+a, b, c = map(float, input().split())
+pi = 3.14159
 
-salario = hrs_trabalhadas * valor_hr
-print(f'NUMBER = {numero}')
-print(f'SALARY = U$ {salario:.2f}')
+triangulo = (a * c) / 2
+circulo = pi * (c ** 2)
+trapezio = (a + b) * c / 2
+quadrado = b * b
+retangulo = a * b
+
+print(f'TRIANGULO: {triangulo:.3f}')
+print(f'CIRCULO: {circulo:.3f}')
+print(f'TRAPEZIO: {trapezio:.3f}')
+print(f'QUADRADO: {quadrado:.3f}')
+print(f'RETANGULO: {retangulo:.3f}')

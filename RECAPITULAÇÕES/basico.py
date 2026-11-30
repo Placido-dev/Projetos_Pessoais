@@ -95,6 +95,13 @@ print(
     '''
 )
 
+raio = float(input())
+
+pi = 3.14159
+volume = (4/3) * pi * raio ** 3
+
+print(f'VOLUME = {volume:.3f}')
+
 velocidade = int(input('Digite a velocidade: '))
 limite = 80
 excesso = velocidade - limite
@@ -605,4 +612,24 @@ for x in a, b, c, d, e:
     if x == t:
         contador += 1
 
-print(contador)        
+print(contador)
+
+
+peca_1 = input().split()
+cod_peca_1, qtd_1, vlr_peca_1 = peca_1
+cod_peca_1 = int(cod_peca_1)
+qtd_1 = int(qtd_1)
+vlr_peca_1 = float(vlr_peca_1)
+
+total_1 = qtd_1 * vlr_peca_1
+
+peca_2 = input().split()
+cod_peca_2, qtd_2, vlr_peca_2 = peca_2
+cod_peca_2 = int(cod_peca_2)
+qtd_2 = int(qtd_2)
+vlr_peca_2 = float(vlr_peca_2)
+
+total_2 = qtd_2 * vlr_peca_2
+
+resultado = total_1 + total_2
+print(f'VALOR A PAGAR: R$ {resultado:.2f}')
